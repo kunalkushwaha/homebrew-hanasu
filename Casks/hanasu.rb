@@ -1,6 +1,6 @@
 cask "hanasu" do
-  version "0.3.0"
-  sha256 "2073addf37800a393ae602f44e88ba940a4b6b73eb3b59c1a8f431652d941c0b"
+  version "0.3.1"
+  sha256 "041df8ecd63f60a49051a55b70d1f50f6b201b19f023bee78c882bba10ccf0f2"
 
   url "https://github.com/kunalkushwaha/homebrew-hanasu/releases/download/v#{version}/Hanasu-#{version}-arm64.zip"
   name "Hanasu"

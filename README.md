@@ -67,9 +67,10 @@ stay on your Mac, and Hanasu picks them up.
 
 - macOS 27 or later, on a Mac with Apple silicon.
 - A microphone, and somewhere you can talk out loud.
-- Apple's speech model for the language you are practising. If your Mac does
-  not have it yet, Hanasu downloads it the first time you use the microphone
-  in that course.
+- Apple's speech model for the language you are practising, about 350 MB. If
+  your Mac does not have it yet, Hanasu downloads it the first time you use
+  the microphone or add a lesson file in that course, and shows how far the
+  download has got.
 - For the "Ask the coach" panel: Apple Intelligence turned on. The lessons
   work without it.
 
