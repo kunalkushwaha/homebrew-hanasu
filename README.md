@@ -45,9 +45,16 @@ Hanasu isn't notarized by Apple yet, so macOS blocks it the first time you
 open it. Go to **System Settings › Privacy & Security** and click **Open
 Anyway**.
 
-To update, run `brew upgrade --cask hanasu`. macOS asks for microphone
-permission again after each update. That's expected until releases are signed.
-Your progress and the lessons you added are kept.
+To update:
+
+```bash
+brew update && brew upgrade --cask hanasu
+```
+
+`brew update` matters: without it, Homebrew can take up to a day to notice a
+new version. **Hanasu › About Hanasu** shows the version you have. macOS asks
+for microphone permission again after each update. That's expected until
+releases are signed. Your progress and the lessons you added are kept.
 
 ### Coming from Japanese Coach
 
