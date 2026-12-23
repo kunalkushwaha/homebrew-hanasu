@@ -44,6 +44,10 @@ Your progress and the lessons you added are kept.
   kanji is needed to start.
 - **Review.** Phrases you have learned come back just before you would forget
   them.
+- **See how you are doing.** The Progress page shows how often you practise,
+  how often your Mac understood you on the first try, which phrases need more
+  work, and what to do next. It is worked out on your Mac from a record of how
+  each line went. Nothing you say is kept, and nothing is sent anywhere.
 - **Ask the coach.** Questions about the lesson you are on, answered on your
   Mac.
 - **Add your own lessons.** Copy the lesson-writing prompt from the app, give

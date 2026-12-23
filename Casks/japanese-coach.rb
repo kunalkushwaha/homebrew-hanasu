@@ -1,6 +1,6 @@
 cask "japanese-coach" do
-  version "0.1.0"
-  sha256 "5e17f30eb253aa6e86db4ae3f21c623b477468e18c7689e5c945c5bcbea1be3c"
+  version "0.2.0"
+  sha256 "e6f0edca8d9e9a23cee8459229371ecc80366e7ad00e50eb2a490a54b99f8669"
 
   url "https://github.com/kunalkushwaha/homebrew-japanese-coach/releases/download/v#{version}/JapaneseCoach-#{version}-arm64.zip"
   name "Japanese Coach"
