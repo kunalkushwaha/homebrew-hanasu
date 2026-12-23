@@ -1,65 +1,108 @@
-<img src="images/icon.png" width="96" align="right" alt="The Japanese Coach icon: a red speech bubble holding the character あ">
+<img src="images/icon.png" width="96" align="right" alt="The Hanasu icon: a red speech bubble holding the character あ">
 
-# Japanese Coach for Homebrew
+# Hanasu
 
-**Learn to speak Japanese from zero, by speaking.** Japanese Coach teaches
-conversational Japanese in ten-minute lessons: hear a phrase, say it, recall
-it, then use it in a short conversation where your Mac plays the other person.
-Everything runs on your Mac with Apple's own speech recognition, voices and
-Apple Intelligence: no cloud services, no accounts, no telemetry.
+**Practise speaking a language out loud, with your Mac as the other person.**
+Hanasu (話す, "to speak") teaches in ten-minute lessons: hear a phrase, say it,
+recall it, then use it in a short conversation. Everything runs on your Mac
+with Apple's own speech recognition, voices and Apple Intelligence: no cloud
+services, no accounts, no telemetry.
+
+Hanasu was called Japanese Coach until version 0.3.0.
 
 <p align="center">
-  <img src="images/conversation.png" width="620" alt="A conversation in Japanese Coach: Tanaka has said よろしく おねがいします, and the learner is asked to say “Pleased to meet you” into the microphone">
+  <img src="images/conversation.png" width="620" alt="A conversation in the Japanese course: Tanaka has said よろしく おねがいします, and the learner is asked to say “Pleased to meet you” into the microphone">
 </p>
+
+## Courses
+
+| Course | Who it is for | Lessons |
+|---|---|---|
+| Japanese | English speakers starting from zero | 12 |
+| English | Japanese speakers | 3 |
+| English speaking practice | People who read and write English but are not comfortable speaking it | 3 |
+
+Choose a course from the menu at the bottom of the sidebar. You can switch at
+any time: each course keeps its own progress.
+
+In English speaking practice there is nothing to translate. The card describes
+the situation, and you find the words yourself:
+
+<p align="center">
+  <img src="images/meeting.png" width="620" alt="A conversation in English speaking practice: in the weekly meeting Tom explains why the release should move, and the learner is asked to say they agree with what was just said">
+</p>
+
+The two English courses are new and short. The Japanese explanations in the
+course for Japanese speakers have not yet been checked by a native speaker.
 
 ## Install
 
 ```bash
-brew install --cask kunalkushwaha/japanese-coach/japanese-coach
+brew install --cask kunalkushwaha/hanasu/hanasu
 ```
 
-Japanese Coach isn't notarized by Apple yet, so macOS blocks it the first time
-you open it. Go to **System Settings › Privacy & Security** and click **Open
+Hanasu isn't notarized by Apple yet, so macOS blocks it the first time you
+open it. Go to **System Settings › Privacy & Security** and click **Open
 Anyway**.
 
-To update, run `brew upgrade --cask japanese-coach`. macOS asks for microphone
+To update, run `brew upgrade --cask hanasu`. macOS asks for microphone
 permission again after each update. That's expected until releases are signed.
 Your progress and the lessons you added are kept.
+
+### Coming from Japanese Coach
+
+Hanasu is a new cask in a renamed tap, so Homebrew does not upgrade Japanese
+Coach in place. Remove the old one, then install Hanasu:
+
+```bash
+brew uninstall --cask japanese-coach
+brew untap kunalkushwaha/japanese-coach
+brew install --cask kunalkushwaha/hanasu/hanasu
+```
+
+Leave out `--zap` when you uninstall: your progress and the lessons you added
+stay on your Mac, and Hanasu picks them up.
 
 ## Requirements
 
 - macOS 27 or later, on a Mac with Apple silicon.
 - A microphone, and somewhere you can talk out loud.
-- Apple's Japanese speech model. Japanese Coach downloads it the first time
-  you use the microphone.
+- Apple's speech model for the language you are practising. If your Mac does
+  not have it yet, Hanasu downloads it the first time you use the microphone
+  in that course.
 - For the "Ask the coach" panel: Apple Intelligence turned on. The lessons
   work without it.
 
 ## What's in it
 
-- **Twelve lessons for complete beginners**, in three units: first meetings,
-  conversation hacks (what to say when you don't understand, how to buy time)
-  and everyday office Japanese.
-- **Speaking first.** Your Mac listens and checks what you said. No kana or
-  kanji is needed to start.
+- **Speaking first.** Your Mac listens and checks what you said. In the
+  Japanese course no kana or kanji is needed to start.
+- **Conversations.** Each lesson ends in a short scene where your Mac plays
+  the other person and you answer out loud.
 - **Review.** Phrases you have learned come back just before you would forget
   them.
 - **See how you are doing.** The Progress page shows how often you practise,
   how often your Mac understood you on the first try, which phrases need more
-  work, and what to do next. It is worked out on your Mac from a record of how
-  each line went. Nothing you say is kept, and nothing is sent anywhere.
+  work, and what to do next, for the course you are in. It is worked out on
+  your Mac from a record of how each line went. Nothing you say is kept, and
+  nothing is sent anywhere.
+
+In the Japanese course only, for now:
+
 - **Ask the coach.** Questions about the lesson you are on, answered on your
   Mac.
 - **Add your own lessons.** Copy the lesson-writing prompt from the app, give
   it to any AI tool or a Japanese-speaking colleague, and import the file. The
   app reviews it before adding it, and says so plainly when it finds problems.
 
-Release notes are on the [Releases](https://github.com/kunalkushwaha/homebrew-japanese-coach/releases)
+The app's own buttons and instructions are in English in every course.
+
+Release notes are on the [Releases](https://github.com/kunalkushwaha/homebrew-hanasu/releases)
 page.
 
 ## Uninstall
 
 ```bash
-brew uninstall --cask japanese-coach
-brew uninstall --zap --cask japanese-coach   # also removes your progress and added lessons
+brew uninstall --cask hanasu
+brew uninstall --zap --cask hanasu   # also removes your progress and added lessons
 ```
