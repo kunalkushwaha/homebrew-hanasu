@@ -8,6 +8,12 @@ recall it, then use it in a short conversation. Everything runs on your Mac
 with Apple's own speech recognition, voices and Apple Intelligence: no cloud
 services, no accounts, no telemetry.
 
+**[Try a lesson in your browser](https://kunalkushwaha.github.io/homebrew-hanasu/)**,
+in English, 日本語, or both side by side. For a walk through installing and
+using it, with pictures, see the
+[guide](https://kunalkushwaha.github.io/homebrew-hanasu/guide.html)
+(日本語 / English).
+
 Hanasu was called Japanese Coach until version 0.3.0.
 
 <p align="center">
@@ -98,14 +104,17 @@ stay on your Mac, and Hanasu picks them up.
   work, and what to do next, for the course you are in. It is worked out on
   your Mac from a record of how each line went. Nothing you say is kept, and
   nothing is sent anywhere.
+- **Add your own lessons.** Give the lesson-writing prompt to any AI tool, or
+  to a colleague who knows the language, and import the file with **Add
+  lessons › Import a lesson file…** The app reviews it before adding it, and
+  says so plainly when it finds problems. In the Japanese course the prompt is
+  in the same menu. For the two English courses it is in the
+  [guide](https://kunalkushwaha.github.io/homebrew-hanasu/guide.html#own-lessons).
 
 In the Japanese course only, for now:
 
 - **Ask the coach.** Questions about the lesson you are on, answered on your
   Mac.
-- **Add your own lessons.** Copy the lesson-writing prompt from the app, give
-  it to any AI tool or a Japanese-speaking colleague, and import the file. The
-  app reviews it before adding it, and says so plainly when it finds problems.
 
 The app's own buttons and instructions are in English in every course.
 
