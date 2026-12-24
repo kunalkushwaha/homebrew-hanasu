@@ -93,6 +93,12 @@ stay on your Mac, and Hanasu picks them up.
   Japanese course no kana or kanji is needed to start.
 - **Conversations.** Each lesson ends in a short scene where your Mac plays
   the other person and you answer out loud.
+- **See how it sounded.** After you say a line, Hanasu draws the rise and fall
+  of your voice beside the lesson voice's, and shows how long the line took,
+  where you stopped, and any words your Mac was less sure it heard. It is a
+  guide, not a grade: it never decides whether you pass, it says nothing about
+  speed, and it can be wrong in a noisy room. Your voice is measured and
+  dropped. Nothing you say is kept.
 - **Review.** Phrases you have learned come back just before you would forget
   them.
 - **Choose the voice.** Pick which of your Mac's voices reads the lessons, in
