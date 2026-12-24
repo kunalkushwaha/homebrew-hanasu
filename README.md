@@ -89,6 +89,10 @@ stay on your Mac, and Hanasu picks them up.
   the other person and you answer out loud.
 - **Review.** Phrases you have learned come back just before you would forget
   them.
+- **Choose the voice.** Pick which of your Mac's voices reads the lessons, in
+  any accent of the language, from the Voice menu at the bottom of the
+  sidebar. The same menu explains how to download a larger, more natural
+  voice from Apple, free.
 - **See how you are doing.** The Progress page shows how often you practise,
   how often your Mac understood you on the first try, which phrases need more
   work, and what to do next, for the course you are in. It is worked out on
